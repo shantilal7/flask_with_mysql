@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## CloudLab
 
 
@@ -397,3 +398,6 @@ This project demonstrates the deployment of a Flask web application integrated w
 It provides practical experience with cloud computing, Linux administration, Python, Git, database configuration, and web application deployment.
 
 **Learn • Deploy • Connect • Test**
+=======
+# flask_with_mysql
+>>>>>>> 3546c80a005ea1724a3556808aafc4edceb3d9ee
