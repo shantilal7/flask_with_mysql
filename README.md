@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-## CloudLab
+## flask_with_mysql
 
 
 A lightweight web application built with **Python Flask and MySQL/MariaDB**, deployed on an **AWS EC2 instance**. This project is a hands-on cloud deployment exercise for practising Linux server administration, Python environment setup, database configuration, application deployment, and testing through an EC2 public IP address.
@@ -292,28 +291,32 @@ The following application flow was tested successfully.
 
 ### 1. Application Home Page
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-01 181229" src="https://github.com/user-attachments/assets/191bbcf1-0e91-4ede-8957-2959ed7e9e50" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 093122" src="https://github.com/user-attachments/assets/acc26ff5-d848-4c72-911a-12b47e0c6bee" />
+
 
 
 
 
 ### 2. Create Account
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-01 181546" src="https://github.com/user-attachments/assets/ad6c8792-d791-426b-81b7-de2608b2b814" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 093206" src="https://github.com/user-attachments/assets/c4815ad0-a38d-448f-a35e-bf5c6945229c" />
+
 
 
 
 
 ### 3. User login
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-01 181538" src="https://github.com/user-attachments/assets/89d1a138-291b-42eb-b090-8d16e0dec27d" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-02 093325" src="https://github.com/user-attachments/assets/b944adec-870c-43c1-9079-ffb74e1bc0af" />
+
 
 
 
 
 ### 4. User Dashboard
 
-<img width="1917" height="1075" alt="Screenshot 2026-12-01 181448" src="https://github.com/user-attachments/assets/24604e73-7ec9-4327-95cb-17c80b87d564" />
+<img width="1916" height="1078" alt="Screenshot 2026-12-02 093354" src="https://github.com/user-attachments/assets/0ebd1ace-60e6-4d38-af56-e679c5c2d457" />
+
 
 
 
